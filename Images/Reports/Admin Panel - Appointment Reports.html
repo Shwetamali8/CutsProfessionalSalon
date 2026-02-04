@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<!-- saved from url=(0051)http://localhost/Majorproject/admin/appointment.php -->
+<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
+          
+          <meta http-equiv="X-UA-Compatible" content="IE=edge">
+          <meta name="viewport" content="width=device-width, initial-scale=1.0">
+          <title>Admin Panel - Appointment Reports</title>
+           <link href="./Admin Panel - Appointment Reports_files/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+<link href="./Admin Panel - Appointment Reports_files/css2" rel="stylesheet">
+<link rel="stylesheet" href="./Admin Panel - Appointment Reports_files/bootstrap-icons.min.css">
+<link rel="stylesheet" href="./Admin Panel - Appointment Reports_files/common.css">    </head>
+    <body class="bg-light">
+
+   <div class="container-fluid bg-dark text-light p-3 d-flex align-items-center justify-content-between sticky-top">
+    <h3 class="mb-0 h-font">WEBSITE</h3>
+    <a href="http://localhost/Majorproject/admin/logout.php" class="btn btn-light btn-sm">LOG OUT</a>
+    </div>
+
+    <div class="col-lg-2 bg-dark border border-top border-3 border-secondary" id="dashboard-menu" style="width:18%;">
+
+    <nav class="navbar navbar-expand-lg navbar-dark">
+                  <div class="container-fluid flex-lg-column align-items-stretch">
+                  <h4 class="mt-2 text-light">ADMIN PANEL</h4>
+                    <button class="navbar-toggler shadow-none" type="button" data-bs-toggle="collapse" data-bs-target="#admindropdown" aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+                      <span class="navbar-toggler-icon"></span>
+                    </button>
+                    <div class="collapse navbar-collapse flex-column align-items-stretch mt-2" id="admindropdown">
+                      <!---1st Filter--->
+                        
+                      <ul class="nav nav-pills flex-column">
+                                    
+                                    <li class="nav-item">
+                                      <a class="nav-link text-white" href="http://localhost/Majorproject/admin/dashboard.php">Dashboard</a>
+                                    </li>
+                                    <li class="nav-item">
+                                      <a class="nav-link text-white" href="http://localhost/Majorproject/admin/services.php">Services</a>
+                                    </li>
+                                    <li class="nav-item">
+                                      <a class="nav-link text-white" href="http://localhost/Majorproject/admin/appointment.php">Appointements</a>
+                                    </li>
+                                    <li class="nav-item">
+                                      <a class="nav-link text-white" href="http://localhost/Majorproject/admin/user_queries.php">User Queries</a>
+                                    </li>
+                                    <li class="nav-item">
+                                      <a class="nav-link text-white" href="http://localhost/Majorproject/admin/registration.php">Registration</a>
+                                    </li>
+                                   
+                                    <li class="nav-item">
+                                      <a class="nav-link text-white" href="http://localhost/Majorproject/admin/employeerpt.php">Employee Report</a>
+                                    </li>
+                                    <li class="nav-item">
+                                      <a class="nav-link text-white" href="http://localhost/Majorproject/admin/settings.php">Settings</a>
+                                    </li>
+                                    <li class="nav-item">
+                                      <a class="nav-link text-white" href="http://localhost/Majorproject/admin/billreport.php">Bill Report</a>
+                                    </li>
+                                  
+                                    
+                                    
+                      </ul>
+                    </div>
+                  </div>
+            </nav>
+    </div>    <div class="container-fluid" id="main-content">
+      <div class="row">
+        <div class="col-lg-10 ms-auto p-4 overflow-hidden">
+            <h3 class="mb-4">APPOINTMENTS </h3>
+         
+             <div class="card border-0 shadow-sm mb-4">
+                  <div class="card-body">
+
+                  <div class="text-end mb-4">
+                    <p><strong>Reports</strong></p>
+                    <!---<a href="?seen=all" class="btn btn-dark rounded-pill shadow-null btn-sm"><i class="bi bi-check-all"></i> Mark all Read</a>
+                    <a href="?del=all" class="btn btn-danger rounded-pill shadow-null btn-sm"><i class="bi bi-trash"></i> Delete All</a>--->
+                    
+                    </div>
+                      <div class="table-responsive-md" style="height:450px; overflow-y:scroll;">
+                              <table class="table table-hover border">
+                                <thead class="sticky-top">
+                                  <tr class="bg-dark text-light">
+                                  <th scope="col" width="10%">Sr.No</th>
+                                  <th scope="col" width="20%">Customer Name</th>
+                                    <th scope="col" width="25%">Email-Id</th>
+                                    <th scope="col" width="10%">Service</th>
+                                    <th scope="col" width="15%">Sub service</th>
+                                    <th scope="col" width="15%">Staff</th>
+                                    <th scope="col" width="10%">Date</th>
+                                    <th scope="col" width="15%">Time</th>
+                                  </tr>
+                                </thead>
+                                <tbody>
+                                       <tr>
+      <td>1</td>
+    <td>Shweta Sadashiv Mali</td>
+    <td>shwetamali08112003@gmail.com</td>
+    <td>Haircut</td>
+     <td>haircutting</td>
+       <td>Ganesh Raut</td>
+      <td>2025-04-19</td>
+      <td>11:29:00</td>
+    </tr>    <tr>
+      <td>2</td>
+    <td>Sanika Vivek Sapkal</td>
+    <td>sanusapkal@gmail.com</td>
+    <td>Skin</td>
+     <td>tan remover</td>
+       <td>Anil Raut</td>
+      <td>2025-04-20</td>
+      <td>12:30:00</td>
+    </tr>    <tr>
+      <td>3</td>
+    <td>Shweta Gajanan Ghate</td>
+    <td>shwetaghate@gmail.com</td>
+    <td>Nails</td>
+     <td>manicure</td>
+       <td>Minakshi  Raut</td>
+      <td>2025-04-19</td>
+      <td>14:30:00</td>
+    </tr>    <tr>
+      <td>4</td>
+    <td>Rohini Pujari</td>
+    <td>rohinepujari@gmail.com</td>
+    <td>Thread</td>
+     <td>upperlip</td>
+       <td>Komal Raut</td>
+      <td>2025-04-26</td>
+      <td>11:31:00</td>
+    </tr>    <tr>
+      <td>5</td>
+    <td>Vaishnavi Raste</td>
+    <td>vaishuraste@gamil.com</td>
+    <td>Body</td>
+     <td>body massage(cream)</td>
+       <td>Komal Raut</td>
+      <td>2025-04-20</td>
+      <td>13:32:00</td>
+    </tr>    <tr>
+      <td>6</td>
+    <td>Tanya Sharma</td>
+    <td>tanyasharma@gmail.com</td>
+    <td>Haircut</td>
+     <td>hair treatment</td>
+       <td>Suraj Sapkal</td>
+      <td>2025-04-26</td>
+      <td>14:13:00</td>
+    </tr>    <tr>
+      <td>7</td>
+    <td>Meera Patel</td>
+    <td>meera1234@gmail.com</td>
+    <td>Skin</td>
+     <td>facial</td>
+       <td>Omkar Mane</td>
+      <td>2025-04-24</td>
+      <td>13:15:00</td>
+    </tr>    <tr>
+      <td>8</td>
+    <td>Riya Mehta</td>
+    <td>riyusmehta11@gmail.com</td>
+    <td>Nails</td>
+     <td>pedicure</td>
+       <td>Vinayak Shinde</td>
+      <td>2025-04-23</td>
+      <td>12:17:00</td>
+    </tr>    <tr>
+      <td>9</td>
+    <td>Kavya Reddy</td>
+    <td>kavyareddy1@gmail.com</td>
+    <td>Thread</td>
+     <td>upperlip</td>
+       <td>Jay Raut</td>
+      <td>2025-04-27</td>
+      <td>11:18:00</td>
+    </tr>    <tr>
+      <td>10</td>
+    <td>Anika Verma</td>
+    <td>anikaverma1222@gmail.com</td>
+    <td>Nails</td>
+     <td>manicure</td>
+       <td>Komal Raut</td>
+      <td>2025-04-30</td>
+      <td>16:17:00</td>
+    </tr>    <tr>
+      <td>11</td>
+    <td>Ishita Joshi</td>
+    <td>ishitajoshi10@gmail.com</td>
+    <td>Nails</td>
+     <td>pedicure</td>
+       <td>Suraj Sapkal</td>
+      <td>2025-04-26</td>
+      <td>11:14:00</td>
+    </tr>                                 
+                                </tbody>
+                              </table>
+                      </div> 
+                  </div>
+            </div>
+        </div>
+      </div>
+      </div>
+    
+
+    <script src="./Admin Panel - Appointment Reports_files/bootstrap.bundle.min.js.download" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+
+<script>
+
+    function alert(type,msg,position='body'){
+        let bs_class=(type=='success') ? 'alert-success' :'alert-danger';
+        let element=document.createElement('div');
+
+        element.innerHTML= `
+        <div class="alert ${bs_class} alert-dismissible fade show custom-alert" role="alert">
+        <strong class="me-3" >${msg}</strong>
+        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="Close"></button>
+        </div>
+        `;
+        document.body.append(element);
+        setTimeout(remAlert,2000);
+    }
+
+    function remAlert()
+    {
+        document.getElementsByClassName('alert')[0].remove();
+    }
+
+    function setActive(){
+        let navbar = document.getElementById('dashboard-menu');
+        let a_tags = navbar.getElementsByTagName('a');
+
+        for(i=0;i<a_tags.length;i++)
+        {
+            let file = a_tags[i].href.split('/').pop();
+            let file_name = file.split('.')[0];
+            
+        }
+    }
+    </script>    
+    </body></html>
